@@ -3,11 +3,10 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:38BDF8&height=220&section=header&text=Yang%20Joonhyung&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20Product%20Builder&descAlignY=59&descSize=18)
 
-### 기획을 코드로, 아이디어를 서비스로 만듭니다.
+### 문제를 아이디어로, 아이디어를 서비스로 만듭니다.
 
-Java와 Spring Boot를 중심으로 서비스의 요구사항을 구조화하고<br>
-데이터 모델링부터 API 설계, 구현, 외부 서비스 연동까지 연결하는 백엔드 개발자입니다.
-
+사용자의 요구를 직접 확인해 이용 흐름과 기능으로 구조화하고,<br>
+Java와 Spring Boot로 구현까지 해 본 경험을 바탕으로 실현할 수 있는 기획을 하는 서비스 기획자입니다.
 </div>
 
 ---
